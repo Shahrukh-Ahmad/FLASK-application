@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+</head>
+<body>
+    <div class="calculate">
+    <h1>Calculate average marks</h1>
+
+    <form action="{{url_for('form')}}" method="POST">
+        <input type="number" name="maths" placeholder="maths" required />
+        <input type="number" name="science" placeholder="science" required />
+        <input type="number" name="english" placeholder="english" required />
+
+
+        <button type="submit" class="btn btn-primary btn-block btn-large">Calculate Button</button>
+    </form>
+
+    <br>
+     The average marks is: {{score}} 
+</br>
+</div>
+
+
+</body>
+</html>
